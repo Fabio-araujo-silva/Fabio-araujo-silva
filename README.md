@@ -17,6 +17,12 @@
 | [hsk-simulados](https://github.com/Fabio-araujo-silva/hsk-simulados) | HSK 1–3 mock exams built only from real past papers: timed exam mode, original audio synced word by word, hover translation, spaced repetition | TypeScript, React, Python, ElevenLabs |
 | [mathsidian-web](https://github.com/Fabio-araujo-silva/mathsidian-web) | Math notes with real LaTeX, in the cloud, built on a decompiled Obsidian | TypeScript |
 | [corta-anuncio-l](https://github.com/Fabio-araujo-silva/corta-anuncio-l) | Chrome extension that hides L-shaped ads in YouTube live streams | JavaScript |
+| [saideira](https://github.com/Fabio-araujo-silva/saideira) | Bar-tab splitter: snap the bill, Claude reads it, tap who had what, Pix charges sent over WhatsApp (in progress) | TypeScript, Hono, Postgres, Claude API |
+| [gpt-ponte](https://github.com/Fabio-araujo-silva/gpt-ponte) | Turns the ChatGPT tab in your browser into an OpenAI-compatible API for OpenCode, SDKs and curl | JavaScript, Chrome extension, Node |
+| [kinect-2-dance](https://github.com/Fabio-araujo-silva/kinect-2-dance) | Dance game that learns the choreography from any video and scores you through the webcam, offline in the browser | JavaScript, MediaPipe (WASM) |
+| [resumo.com](https://github.com/Fabio-araujo-silva/resumo.com) | Subscription platform for AI-made study notes: linked atomic notes, exam mode and spaced-repetition flashcards | JavaScript, Node, Claude API, ElevenLabs |
+| [ofensiva](https://github.com/Fabio-araujo-silva/ofensiva) | Habit tracker with Duolingo-style streaks, a yearly heatmap and a tiny Claude coach | JavaScript, Node, Claude API |
+| [maestro](https://github.com/Fabio-araujo-silva/maestro) | Chrome extension that pauses your YouTube/Spotify music when another sound starts and fades it back in after | JavaScript, Chrome extension |
 
 ### Tools
 

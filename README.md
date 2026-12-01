@@ -9,6 +9,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
+| [fabio-araujo](https://fabio-araujo.vercel.app) | Everything I have live, each project on its own subdomain: one manifest per project drives the page, the subdomains, live health checks and screenshots — [live](https://fabio-araujo.vercel.app) | TypeScript, Vite, Vercel |
 | [pontusca](https://github.com/Fabio-araujo-silva/pontusca) | Live scoreboard for college sports: multiple logged-in scorekeepers, real-time fan feed, overall standings | TypeScript, NestJS, Socket.IO, React |
 | [maquina-de-reels](https://github.com/Fabio-araujo-silva/maquina-de-reels) | Prompt → narrated vertical video, run by AI agents | Node, Claude/OpenAI APIs, HyperFrames |
 | [AiFood](https://github.com/PedroSarni/HackFood-2026) | WhatsApp shopping assistant on iFood's official MCP, 550+ tests | Python, Modal, React |

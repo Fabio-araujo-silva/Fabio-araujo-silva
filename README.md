@@ -27,7 +27,7 @@
 | [djset](https://github.com/Fabio-araujo-silva/djset) | Splits any song into vocals, drums, bass and the rest, right in the browser, for DJs — [live](https://djset-fabio-araujo.vercel.app) | TypeScript, ONNX Runtime Web, WebAssembly |
 | [Bateu!](https://github.com/Fabio-araujo-silva/bateu) | Buraco card game scoreboard with giant progress bars and 3D characters cheering every point — [live](https://bateu-fabio-araujo.vercel.app) | JavaScript, Three.js |
 | [amigo secreto 2](https://amigo-secreto-2-fabio-araujo.vercel.app) | Secret Santa where nobody, not even the server, can find out who drew whom — [live](https://amigo-secreto-2-fabio-araujo.vercel.app) | TypeScript, React, Hono, Postgres |
-| [Wall simulator](https://quadros-fabio-araujo.vercel.app) | Posters on a photo of the wall at real size: resize, drag and see what it will cost — [live](https://quadros-fabio-araujo.vercel.app) | JavaScript, Python |
+| [Wall simulator](https://github.com/Fabio-araujo-silva/simulador-parede) | Your posters on a photo of your own wall at real size: pin the corners, type the real measurements and see each photo's print resolution — [live](https://quadros-fabio-araujo.vercel.app) | JavaScript, Canvas, Postgres |
 
 ### Tools
 

@@ -15,15 +15,19 @@
 | [AiFood](https://github.com/PedroSarni/HackFood-2026) | WhatsApp shopping assistant on iFood's official MCP, 550+ tests | Python, Modal, React |
 | [handwrite_bot](https://github.com/Fabio-araujo-silva/handwrite_bot) | Markdown/LaTeX → handwritten pages (VATr++), GPU endpoint + WhatsApp bot | Python, PyTorch, Modal |
 | [mybandecopal](https://github.com/Fabio-araujo-silva/mybandecopal) | USP cafeteria menu with calories and macros — [live](https://mybandecopal.vercel.app) | JavaScript, Vercel |
-| [hsk-simulados](https://github.com/Fabio-araujo-silva/hsk-simulados) | HSK 1–3 mock exams built only from real past papers: timed exam mode, original audio synced word by word, hover translation, spaced repetition | TypeScript, React, Python, ElevenLabs |
+| [hsk-simulados](https://github.com/Fabio-araujo-silva/hsk-simulados) | HSK 1–3 mock exams built only from real past papers: timed exam mode, original audio synced word by word, hover translation, spaced repetition — [live](https://hsk-simulados.vercel.app) | TypeScript, React, Python, ElevenLabs |
 | [mathsidian-web](https://github.com/Fabio-araujo-silva/mathsidian-web) | Math notes with real LaTeX, in the cloud, built on a decompiled Obsidian | TypeScript |
 | [corta-anuncio-l](https://github.com/Fabio-araujo-silva/corta-anuncio-l) | Chrome extension that hides L-shaped ads in YouTube live streams | JavaScript |
 | [DANFE](https://github.com/Fabio-araujo-silva/saideira) | Bar-tab splitter: snap the bill, Claude reads it, tap who had what, Pix charges sent over WhatsApp — [live](https://danfe-fabio-araujo.vercel.app) | TypeScript, Hono, Postgres, Claude API |
 | [gpt-ponte](https://github.com/Fabio-araujo-silva/gpt-ponte) | Turns the ChatGPT tab in your browser into an OpenAI-compatible API for OpenCode, SDKs and curl | JavaScript, Chrome extension, Node |
-| [kinect-2-dance](https://github.com/Fabio-araujo-silva/kinect-2-dance) | Dance game that learns the choreography from any video and scores you through the webcam, offline in the browser | JavaScript, MediaPipe (WASM) |
+| [kinect-2-dance](https://github.com/Fabio-araujo-silva/kinect-2-dance) | Dance game that learns the choreography from any video and scores you through the webcam, offline in the browser — [live](https://passinho-fabio-araujo.vercel.app) | JavaScript, MediaPipe (WASM) |
 | [resumo.com](https://github.com/Fabio-araujo-silva/resumo.com) | Subscription platform for AI-made study notes: linked atomic notes, exam mode and spaced-repetition flashcards | JavaScript, Node, Claude Code, ElevenLabs |
-| [ofensiva](https://github.com/Fabio-araujo-silva/ofensiva) | Habit tracker with Duolingo-style streaks, a yearly heatmap and a tiny Claude coach | JavaScript, Node, Claude API |
+| [ofensiva](https://github.com/Fabio-araujo-silva/ofensiva) | Habit tracker with Duolingo-style streaks, a yearly heatmap and a tiny Claude coach — [live](https://ofensiva-fabio-araujo.vercel.app) | JavaScript, Node, Claude API |
 | [maestro](https://github.com/Fabio-araujo-silva/maestro) | Chrome extension that pauses your YouTube/Spotify music when another sound starts and fades it back in after | JavaScript, Chrome extension |
+| [djset](https://github.com/Fabio-araujo-silva/djset) | Splits any song into vocals, drums, bass and the rest, right in the browser, for DJs — [live](https://djset-fabio-araujo.vercel.app) | TypeScript, ONNX Runtime Web, WebAssembly |
+| [Bateu!](https://github.com/Fabio-araujo-silva/bateu) | Buraco card game scoreboard with giant progress bars and 3D characters cheering every point — [live](https://bateu-fabio-araujo.vercel.app) | JavaScript, Three.js |
+| [amigo secreto 2](https://amigo-secreto-2-fabio-araujo.vercel.app) | Secret Santa where nobody, not even the server, can find out who drew whom — [live](https://amigo-secreto-2-fabio-araujo.vercel.app) | TypeScript, React, Hono, Postgres |
+| [Wall simulator](https://quadros-fabio-araujo.vercel.app) | Posters on a photo of the wall at real size: resize, drag and see what it will cost — [live](https://quadros-fabio-araujo.vercel.app) | JavaScript, Python |
 
 ### Tools
 

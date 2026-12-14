@@ -28,6 +28,7 @@
 | [Bateu!](https://github.com/Fabio-araujo-silva/bateu) | Buraco card game scoreboard with giant progress bars and 3D characters cheering every point — [live](https://bateu-fabio-araujo.vercel.app) | JavaScript, Three.js |
 | [amigo secreto 2](https://amigo-secreto-2-fabio-araujo.vercel.app) | Secret Santa where nobody, not even the server, can find out who drew whom — [live](https://amigo-secreto-2-fabio-araujo.vercel.app) | TypeScript, React, Hono, Postgres |
 | [Wall simulator](https://github.com/Fabio-araujo-silva/simulador-parede) | Your posters on a photo of your own wall at real size: pin the corners, type the real measurements and see each photo's print resolution — [live](https://quadros-fabio-araujo.vercel.app) | JavaScript, Canvas, Postgres |
+| [Lupa](https://github.com/Fabio-araujo-silva/lupa) | Supermarket deals in São Carlos checked against a price history kept forever: real vs. inflated discounts and shrinkflation, a search where Claude judges every result, and a voice shopping agent that builds the cheapest cart — [live](https://lupa-fabio-araujo.vercel.app) | JavaScript, Node, Postgres, Claude API, ElevenLabs |
 
 ### Tools
 
